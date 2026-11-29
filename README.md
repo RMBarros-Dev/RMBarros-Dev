@@ -1,105 +1,115 @@
-<!-- English profile. Translations: README.pt-BR.md and README.es.md. -->
-<p align="right"><strong>Languages:</strong> <a href="README.md">English</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.es.md">Español</a></p>
+<!-- RMBarros-Dev | synchronized multilingual profile | 2026-11-29 -->
+<p align="right"><a href="README.md">English</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.es.md">Español</a></p>
 
 <div align="center">
   <img src="assets/brand/banner.svg" alt="Renan Monteiro Barros — Software Development" width="100%" />
-  <br />
-  <img src="assets/brand/logo.svg" alt="Personal brand symbol" width="72" />
   <h1>Renan Monteiro Barros</h1>
-  <p><strong>Computer Science Undergraduate · Python / Django · Web Development</strong></p>
-  <p><a href="mailto:cienciadacomputacaorenan@gmail.com">Email</a> · <a href="https://github.com/RMBarros-Dev?tab=repositories">Repositories</a></p>
+  <p><strong>Computer Science Undergraduate | Software Development | Software Engineering</strong></p>
+  <p><a href="https://github.com/RMBarros-Dev?tab=repositories">GitHub</a> · <a href="mailto:cienciadacomputacaorenan@gmail.com">Email</a></p>
 </div>
 
-## About
+## 01 · About
 
-I study Computer Science at **Universidade Cruzeiro do Sul** and build academic and experimental software projects with a focus on web applications, backend development, data modelling and maintainable code.
+I am a Computer Science undergraduate at Universidade Cruzeiro do Sul, Brazil. I develop academic, personal and experimental projects to apply computing fundamentals to software development. My interests span backend engineering, full-stack applications, HTTP APIs, relational databases, software quality, security and accessible web interfaces.
 
-My portfolio includes two projects I currently report as functional: **Olokuti Digital** and **Instituto Nova Esperança**. This is a statement of current project status, not an independent production-readiness or uptime certification. I distinguish implemented features, learning experiments and future work.
+## 02 · Software portfolio
 
-## Featured projects
+### [Olokuti Digital](https://github.com/RMBarros-Dev/Olokuti-Digital)
 
-### 1. [Olokuti Digital](https://github.com/RMBarros-Dev/Olokuti-Digital) — Django application
+Academic MVP for catalogue management, operational tasks, permissions, reports and audit events. Not an official company system.
 
-**Status:** Functional (developer-reported) · **Stack:** Python 3.12, Django 5.2, PostgreSQL, HTML, HTMX
+**Stack:** Python · Django · PostgreSQL · HTMX
 
-An academic and experimental MVP exploring product catalogue management and operational workflows. The repository documents authentication, role-based permissions, catalogue records, task management, reports and audit events.
+[Source code](https://github.com/RMBarros-Dev/Olokuti-Digital) · [Configured demonstration (availability may vary)](https://olokuti-web-production.up.railway.app/)
 
-- **Architecture:** Modular Django monolith, ORM and PostgreSQL.
-- **Engineering focus:** Authentication and authorisation, data validation, reports, operational events and deployment configuration.
-- **Demonstration:** [Railway deployment](https://olokuti-web-production.up.railway.app/) (availability may vary).
-- **Scope:** Not an official Olokuti system and not a production-ready business product; no real payment or inventory synchronisation.
+### [Instituto Nova Esperança](https://github.com/RMBarros-Dev/instituto-nova-esperanca)
 
-[Source code and setup](https://github.com/RMBarros-Dev/Olokuti-Digital)
+Multilingual institutional website with localized content, responsive interfaces and PWA resources.
 
-### 2. [Instituto Nova Esperança](https://github.com/RMBarros-Dev/instituto-nova-esperanca) — Multilingual institutional website
+**Stack:** HTML · CSS · JavaScript · JSON · Node.js · PWA
 
-**Status:** Functional (developer-reported) · **Stack:** HTML5, CSS3, JavaScript, Node.js build scripts, PWA
+[Source code](https://github.com/RMBarros-Dev/instituto-nova-esperanca)
 
-A multi-page institutional website with locale-specific pages, structured JSON content and Progressive Web App resources.
+### [Hydra Digital Shop](https://github.com/RMBarros-Dev/Hydra-Digital-Shop)
 
-- **Architecture:** Static pages with shared styles, scripts and content assets.
-- **Engineering focus:** Responsive design, internationalisation, accessibility practices, PWA resources and automated validation scripts.
-- **Validation:** The repository documents checks for routes, links, content, HTML and accessibility; passing results and deployed availability should be verified independently.
-- **Scope:** Institutional claims, translations and WCAG conformance are not independently certified by the presence of code or automated checks.
+Full-stack digital storefront study with simulated checkout and local orchestration.
 
-[Source code and setup](https://github.com/RMBarros-Dev/instituto-nova-esperanca)
+**Stack:** C# · ASP.NET Core · React · TypeScript · EF Core · SQL Server · Aspire
 
-## Technologies used in featured projects
+[Source code](https://github.com/RMBarros-Dev/Hydra-Digital-Shop)
 
-| Area | Technologies |
+### [Api-Connect](https://github.com/RMBarros-Dev/Api-Connect)
+
+Comparative laboratory with independent HTTP services and API contracts.
+
+**Stack:** Node.js · Express · ASP.NET Core · Blazor · OpenAPI
+
+[Source code](https://github.com/RMBarros-Dev/Api-Connect)
+
+### [Sistema Bancário](https://github.com/RMBarros-Dev/Sistema-Bancario)
+
+Educational banking simulation with domain rules, persistence abstractions and unit tests.
+
+**Stack:** C# · .NET · xUnit
+
+[Source code](https://github.com/RMBarros-Dev/Sistema-Bancario)
+
+### [Jogo da Adivinhação](https://github.com/RMBarros-Dev/Jogo-da-Adivinha-o)
+
+Console game exploring object-oriented design, logic, input validation and testable randomness.
+
+**Stack:** C# · .NET
+
+[Source code](https://github.com/RMBarros-Dev/Jogo-da-Adivinha-o)
+
+> Projects are academic or experimental. Features and technologies are described from repository documentation; tests, deployments and production readiness must be verified independently.
+
+## 03 · Technologies and tools
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+</p>
+
+| Technical scope | Technologies |
 |---|---|
-| Backend | Python, Django |
-| Database | PostgreSQL, Django ORM |
-| Frontend | HTML, CSS, JavaScript, HTMX |
-| Web delivery | PWA, Service Worker, Node.js tooling |
-| Development | Git, GitHub, automated checks and project documentation |
+| Backend | Python · Django · C# · .NET · ASP.NET Core · Node.js · Express |
+| Frontend | HTML · CSS · JavaScript · TypeScript · React · HTMX · Blazor |
+| Data and persistence | SQL · PostgreSQL · SQL Server LocalDB · Django ORM · Entity Framework Core |
+| Web and delivery | PWA · Service Worker · .NET Aspire · Railway |
+| Quality and tooling | Git · GitHub · GitHub Actions · pytest · xUnit · Ruff · CodeQL |
 
-Other technologies explored through coursework or experimental repositories include **C#, .NET, React, TypeScript, Node.js and Express**. This list describes learning and project exposure, not equal proficiency across all tools.
+## 04 · Engineering practices
 
-## Engineering practices
+- Modular organization, separation of responsibilities and architecture proportional to the problem.
+- Data modelling, input validation and access control where applicable.
+- Version control, reproducible setup, automated tests and continuous integration.
+- Responsive interfaces, localization, accessibility and documentation of limitations.
 
-I aim to make software understandable, testable and maintainable. The repositories document project-specific practices, including:
+## 05 · Education and continuing learning
 
-- Separation of responsibilities and modular organisation.
-- Environment-specific configuration and protection of credentials.
-- Validation, access control and careful handling of user data.
-- Automated checks, version control and reproducible setup instructions.
-- Accessibility, localisation and explicit documentation of known limitations.
+B.Sc. in Computer Science — Universidade Cruzeiro do Sul (in progress). The English continuing education catalogue documents **45 records and 2,136 nominal hours** across software development, networking, security, data, AI, management and UX. The Cisco Junior Cybersecurity Analyst Career Path (120 h) is recorded separately to prevent double counting. These figures are documented workloads, not professional experience or proof of proficiency.
 
-**Evidence matters:** a workflow file, badge or documented practice does not by itself prove that a build passes or that an application is secure. See each repository's source, tests and GitHub Actions history for verification.
+[Continuing education catalogue](docs/certifications.en.md)
 
-## Other academic and experimental projects
+## 06 · Development roadmap
 
-| Repository | Focus | Status |
-|---|---|---|
-| [Hydra Digital Shop](https://github.com/RMBarros-Dev/Hydra-Digital-Shop) | ASP.NET Core, React, TypeScript, .NET Aspire | Study / implementation to verify |
-| [Sistema Bancário](https://github.com/RMBarros-Dev/Sistema-Bancario) | C#/.NET, domain rules, xUnit tests | Educational simulation |
-| [Api-Connect](https://github.com/RMBarros-Dev/Api-Connect) | HTTP APIs with Node.js/Express and .NET | API laboratory |
-| [Jogo da Adivinhação](https://github.com/RMBarros-Dev/Jogo-da-Adivinha-o) | Programming fundamentals | Educational exercise |
-| [Corinthians Ticket Bot](https://github.com/RMBarros-Dev/corinthians-ticket-bot) | Python/Selenium automation | Educational automation study |
+- Strengthen algorithms, data structures and software design.
+- Improve API contracts, database modelling and automated testing.
+- Validate deployments, accessibility, security and operational reliability.
+- Document technical decisions and build reproducible projects.
 
-These repositories are not presented here as verified live applications.
+## 07 · Contact
 
-## Education
-
-**B.Sc. in Computer Science — Universidade Cruzeiro do Sul (in progress).**
-
-My complementary education catalogue currently documents **45 records totalling 2,136 nominal hours** across software engineering, networks, security, data and AI, management and UX. These figures reflect provider-stated course workloads; they are **not** measures of professional experience, proficiency or unique hours spent studying.
-
-For itemised records, sources, classification methodology and institutional breakdown, see the [complementary education catalogue](docs/certifications.en.md). This detailed material is intentionally kept outside the profile overview.
-
-## Current development priorities
-
-1. Validate core user journeys and maintain regression tests for both functional projects.
-2. Document repeatable deployments, operational constraints and known issues.
-3. Improve accessibility, security review and dependency maintenance.
-4. Strengthen database design, API development and software engineering fundamentals.
-
-## Contact
-
-- **GitHub:** [RMBarros-Dev](https://github.com/RMBarros-Dev)
-- **Email:** [cienciadacomputacaorenan@gmail.com](mailto:cienciadacomputacaorenan@gmail.com)
+- GitHub: [RMBarros-Dev](https://github.com/RMBarros-Dev)
+- Email: [cienciadacomputacaorenan@gmail.com](mailto:cienciadacomputacaorenan@gmail.com)
 
 ---
 
-<sub>This profile describes academic and experimental work. For current behaviour and implementation details, consult the corresponding repositories.</sub>
+<sub>RMBarros-Dev · Computer Science · Software Development</sub>
