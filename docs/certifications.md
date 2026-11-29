@@ -2,7 +2,7 @@
 
 Catálogo documental das formações complementares de Renan Monteiro Barros. Os dados abaixo foram transcritos dos certificados, declarações e imagens fornecidos pelo titular.
 
-> **Escopo:** 44 registros de formação, com soma nominal de 2.109 horas. A soma representa as cargas horárias declaradas nos documentos; não é uma medida de experiência profissional, proficiência ou horas líquidas únicas. Trilhas e cursos podem ter conteúdos relacionados ou sobrepostos.
+> **Escopo:** 45 registros de formação, com soma nominal de 2.136 horas. A soma representa as cargas horárias declaradas nos documentos; não é uma medida de experiência profissional, proficiência ou horas líquidas únicas. Trilhas e cursos podem ter conteúdos relacionados ou sobrepostos.
 
 ## Resumo por instituição
 
@@ -10,9 +10,9 @@ Catálogo documental das formações complementares de Renan Monteiro Barros. Os
 |---|---:|---:|
 | Universidade Cruzeiro do Sul (incluindo Cruzeiro do Sul Virtual) | 14 | 1.520 h |
 | FGV Online | 17 | 222 h |
-| Cisco Networking Academy / UNICSUL e SENAI-SC/LAB365 | 7 | 193 h |
+| Cisco Networking Academy / UNICSUL e SENAI-SC/LAB365 | 8 | 220 h |
 | Escola Nacional de Administração Pública (Enap) | 6 | 174 h |
-| **Total** | **44** | **2.109 h** |
+| **Total** | **45** | **2.136 h** |
 
 ## Universidade Cruzeiro do Sul (incluindo Cruzeiro do Sul Virtual)
 
@@ -73,18 +73,25 @@ As declarações recebidas em documentos enviados em momentos diferentes estão 
 
 ## Cisco Networking Academy / UNICSUL
 
+### Trilha Junior Cybersecurity Analyst
+
+Conforme o [catálogo em inglês](certifications.en.md), a trilha Junior Cybersecurity Analyst Career Path foi concluída em 21/11/2026, com carga horária de 120 h. Essa carga não é somada separadamente ao total nominal, pois os cursos constituintes são contabilizados individualmente, evitando dupla contagem.
+
+### Registros de cursos
+
 | Curso | Horas | Data de conclusão |
 |---|---:|---|
 | Dispositivos de Rede e Configuração Inicial | 22 h | 08/06/2026 |
 | Conceitos Básicos de Redes | 22 h | 21/01/2026 |
-| Gerenciamento de Ameaças Cibernéticas | 16 h | 18/09/2025 |
+| Gerenciamento de Ameaças Cibernéticas | 16 h | 21/11/2026 |
 | Python Essentials 1 | 30 h | 19/09/2025 |
 | Sensibilização para a Segurança Digital | 6 h | 18/11/2026 |
 | Hacker Ético | 70 h | 19/11/2026 |
 | Segurança de endpoint | 27 h | 19/11/2026 |
-| **Subtotal** | **193 h** | |
+| Defesa de Redes (Network Defense) | 27 h | 21/11/2026 |
+| **Subtotal** | **220 h** | |
 
-O certificado de Gerenciamento de Ameaças Cibernéticas identifica a oferta pela UNICSUL — Universidade Cruzeiro do Sul, por meio do programa Cisco Networking Academy.
+O registro anterior em português indicava 18/09/2025 para Gerenciamento de Ameaças Cibernéticas; a data de 21/11/2026 segue o catálogo atualizado em inglês. A divergência deve ser confrontada com os documentos originais. A inclusão de Defesa de Redes também segue esse catálogo.
 
 **Comprovação das cargas horárias:** os PDFs dos certificados de Python Essentials 1, Sensibilização para a Segurança Digital e Hacker Ético não exibem carga horária. Os valores de 30 h, 6 h e 70 h foram transcritos das respectivas capturas da plataforma de cursos enviadas pelo titular. As datas acima correspondem às datas de conclusão impressas nos PDFs. O certificado de Python Essentials 1 não apresenta código de validação visível; Sensibilização para a Segurança Digital apresenta o Cert ID `a18b4adc-4f80-4488-a9fe-4c44e37e4d9a`; Hacker Ético apresenta o Cert ID `847e78e1-c6a6-41ec-9028-ba1cd8e1769e`; Segurança de endpoint apresenta o Cert ID `fde4964f-306d-4c44-94b3-52613791c357`.
 
@@ -177,7 +184,7 @@ A carga horária de 27 horas foi transcrita da plataforma de aprendizagem. A cap
 
 ## Organização por áreas de conhecimento
 
-A classificação abaixo distribui cada um dos 44 registros em uma única área, usando os títulos e conteúdos expressos nos documentos. As horas por área são a soma das cargas horárias declaradas dos cursos nela classificados. Essa organização é editorial e não representa avaliação de proficiência.
+A classificação abaixo distribui cada um dos 45 registros em uma única área, usando os títulos e conteúdos expressos nos documentos. As horas por área são a soma das cargas horárias declaradas dos cursos nela classificados. Essa organização é editorial e não representa avaliação de proficiência.
 
 ### 1. Desenvolvimento e engenharia de software — 340 h
 
@@ -204,7 +211,7 @@ A classificação abaixo distribui cada um dos 44 registros em uma única área,
 | Conceitos Básicos de Redes | 22 h |
 | **Total da área** | **514 h** |
 
-### 3. Cibersegurança, perícia e governança de TI — 443 h
+### 3. Cibersegurança, perícia e governança de TI — 470 h
 
 | Curso | Carga horária |
 |---|---:|
@@ -217,7 +224,8 @@ A classificação abaixo distribui cada um dos 44 registros em uma única área,
 | Sensibilização para a Segurança Digital | 6 h |
 | Hacker Ético (Cisco Networking Academy) | 70 h |
 | Segurança de endpoint (Cisco Networking Academy) | 27 h |
-| **Total da área** | **443 h** |
+| Defesa de Redes (Cisco Networking Academy) | 27 h |
+| **Total da área** | **470 h** |
 
 ### 4. Dados, ciência de dados e inteligência artificial — 338 h
 
@@ -271,14 +279,14 @@ A classificação abaixo distribui cada um dos 44 registros em uma única área,
 |---|---:|---:|
 | Desenvolvimento e engenharia de software | 8 | 340 h |
 | Infraestrutura, redes e computação em nuvem | 5 | 514 h |
-| Cibersegurança, perícia e governança de TI | 9 | 443 h |
+| Cibersegurança, perícia e governança de TI | 10 | 470 h |
 | Dados, ciência de dados e inteligência artificial | 10 | 338 h |
 | Gestão, negócios e transformação digital | 4 | 257 h |
 | UX, design e aplicações interativas | 7 | 204 h |
 | Pesquisa e literacia da informação digital | 1 | 13 h |
-| **Total geral** | **44** | **2.109 h** |
+| **Total geral** | **45** | **2.136 h** |
 
-**Critério de contabilização:** cada registro foi atribuído a uma única área para evitar dupla contagem. Os subtotais por área somam as cargas horárias declaradas nos documentos e reconciliam com o total nominal de 2.109 horas do catálogo. A classificação pode envolver julgamento editorial quando um curso tem conteúdo transversal; por isso, a área indica o enquadramento adotado para fins de organização, não exclusividade temática nem domínio comprovado.
+**Critério de contabilização:** cada registro foi atribuído a uma única área para evitar dupla contagem. Os subtotais por área somam as cargas horárias declaradas nos documentos e reconciliam com o total nominal de 2.136 horas do catálogo. A classificação pode envolver julgamento editorial quando um curso tem conteúdo transversal; por isso, a área indica o enquadramento adotado para fins de organização, não exclusividade temática nem domínio comprovado.
 
 ## Relação entre os domínios do perfil e a documentação formativa
 
@@ -288,7 +296,7 @@ Esta seção conecta os domínios apresentados no perfil profissional às evidê
 |---|---|---|
 | Desenvolvimento e Engenharia de Software | Programação Avançada; Desenvolvimento Ágil de Software; Git e GitHub; Scrum; Kanban; CSS e HTML; Python Essentials 1; Linguagem R | Formação em programação, práticas de desenvolvimento e ferramentas. Não equivale, isoladamente, a experiência profissional em engenharia de software. |
 | Infraestrutura, redes e computação em nuvem | Administração de Redes e Servidores; Redes Cisco; Arquiteturas de Computação em Nuvem; Dispositivos de Rede e Configuração Inicial; Conceitos Básicos de Redes | Evidência de estudo em redes, administração e arquiteturas de nuvem. Não comprova operação de infraestrutura em ambiente produtivo. |
-| Cibersegurança, perícia e governança de TI | Segurança da Informação e Codificação Segura; Gerenciamento de Ameaças Cibernéticas; Proteção de Dados; Sensibilização para a Segurança Digital; Segurança de endpoint; Hacker Ético; Cibersegurança: Anatomia Clássica de um Ciberataque; Perícia Forense Computacional; Governança de TI com COBIT e ITIL | Reúne segurança, privacidade, ameaças, perícia e governança. Os cursos têm escopos distintos e não constituem, em conjunto, certificação profissional de segurança. |
+| Cibersegurança, perícia e governança de TI | Segurança da Informação e Codificação Segura; Gerenciamento de Ameaças Cibernéticas; Proteção de Dados; Sensibilização para a Segurança Digital; Segurança de endpoint; Defesa de Redes; Hacker Ético; Cibersegurança: Anatomia Clássica de um Ciberataque; Perícia Forense Computacional; Governança de TI com COBIT e ITIL | Reúne segurança, privacidade, ameaças, perícia e governança. Os cursos têm escopos distintos e não constituem, em conjunto, certificação profissional de segurança. |
 | Dados, Ciência de Dados e Inteligência Artificial | Introdução à Ciência de Dados; SQL; Armazenamento e Gestão de Dados; Álgebra Linear e Ciência de Dados; Tópicos em Machine Learning; Linguagem R; Big Data; Ética e Inovação Responsável com Dados; IA e Transformação Digital; Engenharia de Prompts; Soluções Preditivas Baseadas em Dados com o Uso do R e do Python | Evidência de exposição a fundamentos, ferramentas e aplicações de dados e IA. Não demonstra, por si só, domínio de modelos, pesquisa ou implantação de sistemas de IA. |
 | Gestão, negócios e transformação digital | Conhecimento de Negócio; Gestão Municipal: Planejamento e Governança; Novas Tecnologias para a Transformação Digital; Noções Gerais de Auditoria | Abrange conteúdos de negócio, gestão pública, planejamento, transformação digital e auditoria. Não representa experiência de gestão ou auditoria profissional. |
 | UX, design e aplicações interativas | Introdução à Experiência do Usuário; Design Thinking; Planejamento Visual e Gráfico; Animação Digital; Jogos para Dispositivos Móveis; Design Instrucional e Tecnologia com Articulate Storyline 360 | Formação em experiência, design, conteúdo e aplicações interativas. Não equivale a uma especialização formal em UX ou design. |
