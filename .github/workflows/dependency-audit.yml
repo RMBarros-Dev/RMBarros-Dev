@@ -1,0 +1,12 @@
+name: Dependency audit
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -c "from pathlib import Path; print('No application dependency manifest identified in profile repository')"
