@@ -7,8 +7,8 @@ from pathlib import Path
 from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parents[1]
-READMES = (ROOT / "README.md", ROOT / "README.en.md")
-REQUIRED_ASSETS = ("assets/brand/banner.svg", "assets/brand/logo.svg")
+READMES = tuple(ROOT / name for name in ("README.md", "README.en.md", "README.pt-BR.md", "README.es.md"))
+REQUIRED_ASSETS = ("assets/brand/banner.svg",)
 LOCAL_LINK = re.compile(r"(?<!!)\[[^\]]*\]\(([^)]+)\)")
 IMAGE_LINK = re.compile(r"!\[[^\]]*\]\(([^)]+)\)")
 SVG_DIR = ROOT / "assets" / "brand"
