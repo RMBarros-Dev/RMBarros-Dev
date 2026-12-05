@@ -38,10 +38,11 @@ jobs:
               f"https://api.github.com/repos/{repository}/languages",
               headers={
                   "Accept": "application/vnd.github+json",
-                  "Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}",
                   "X-GitHub-Api-Version": "2022-11-28",
               },
           )
+          if token := os.environ.get("GITHUB_TOKEN"):
+              request.add_header("Authorization", f"Bearer {token}")
           languages = {}
           for project in ("Jogo-da-Adivinha-o", "Sistema-Bancario", "Hydra-Digital-Shop", "Api-Connect", "instituto-nova-esperanca", "Olokuti-Digital"):
               project_request = urllib.request.Request(f"https://api.github.com/repos/{repository.split(chr(47))[0]}/{project}/languages", headers=dict(request.header_items()))
@@ -52,9 +53,9 @@ jobs:
           if total <= 0:
               raise SystemExit("No measurable source bytes returned; existing metrics were not replaced.")
 
-          ordered = sorted(languages.items(), key=lambda item: item[1], reverse=True)
+          ordered = sorted(languages.items(), key=lambda item: (-item[1], item[0]))
           palette = ["#2563EB", "#0F766E", "#D97706", "#7C3AED", "#DB2777", "#475569", "#0891B2", "#65A30D"]
-          x, rects, legend, rows = 0.0, [], [], []
+          x, rects, legend, rows, rows_pt = 0.0, [], [], [], []
           for index, (name, size) in enumerate(ordered):
               share = size / total * 100
               segment = 1000 - x if index == len(ordered) - 1 else 1000 * size / total
@@ -62,23 +63,26 @@ jobs:
               rects.append(f'<rect x="{x:.2f}" y="8" width="{segment:.2f}" height="22" fill="{color}"><title>{html.escape(name)}: {share:.2f}% ({size:,} bytes)</title></rect>')
               legend.append(f'<text x="{(index % 4) * 250 + 8}" y="{48 + (index // 4) * 18}" font-family="Arial,sans-serif" font-size="12" fill="#334155"><tspan fill="{color}">●</tspan> {html.escape(name)} {share:.1f}%</text>')
               rows.append(f"| {name} | {size:,} | {share:.2f}% |")
+              size_pt = f"{size:,}".replace(",", ".")
+              share_pt = f"{share:.2f}".replace(".", ",")
+              rows_pt.append(f"| {name} | {size_pt} | {share_pt}% |")
               x += segment
 
           svg_height = max(74, 54 + ((len(ordered) + 3) // 4) * 18)
-          svg = f'<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="{svg_height}" viewBox="0 0 1000 {svg_height}"><rect width="100%" height="100%" rx="10" fill="#F8FAFC"/>{"".join(rects)}{"".join(legend)}</svg>'
+          svg = f'<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="{svg_height}" viewBox="0 0 1000 {svg_height}"><title>Portfolio source language distribution</title><rect width="100%" height="100%" rx="10" fill="#F8FAFC"/>{"".join(rects)}{"".join(legend)}</svg>'
           metrics_dir = Path("assets/metrics")
           metrics_dir.mkdir(parents=True, exist_ok=True)
           (metrics_dir / "repository-languages.svg").write_text(svg, encoding="utf-8")
 
           en = "### Portfolio language distribution (GitHub Linguist)\n\n![Repository language distribution](assets/metrics/repository-languages.svg)\n\n| Language | Source bytes | Share |\n|---|---:|---:|\n" + "\n".join(rows) + f"\n\n_Total measured source bytes: {total:,}._\n"
-          pt = "### Distribuição de linguagens do portfólio (GitHub Linguist)\n\n![Distribuição de linguagens do repositório](assets/metrics/repository-languages.svg)\n\n| Linguagem | Bytes de código | Participação |\n|---|---:|---:|\n" + "\n".join(rows) + f"\n\n_Total de bytes de código contabilizados: {total:,}._\n"
+          total_pt = f"{total:,}".replace(",", ".")
+          pt = "### Distribuição de linguagens do portfólio (GitHub Linguist)\n\n![Distribuição de linguagens do repositório](assets/metrics/repository-languages.svg)\n\n| Linguagem | Bytes de código | Participação |\n|---|---:|---:|\n" + "\n".join(rows_pt) + f"\n\n_Total de bytes de código contabilizados: {total_pt}._\n"
+
           start, end = "<!-- REPOSITORY_METRICS_START -->", "<!-- REPOSITORY_METRICS_END -->"
-          for filename, generated in (("README.md", en), ("README.pt-BR.md", pt)):
+          for filename, generated in (("README.md", pt), ("README.en.md", en)):
               path = Path(filename)
-              if not path.exists():
-                  continue
               content = path.read_text(encoding="utf-8")
-              if start not in content or end not in content:
+              if content.count(start) != 1 or content.count(end) != 1 or content.index(start) > content.index(end):
                   raise SystemExit(f"Metrics markers missing from {filename}; refusing to overwrite.")
               before, remainder = content.split(start, 1)
               _, after = remainder.split(end, 1)
@@ -88,21 +92,4 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.METRICS_PR_TOKEN }}
           BASE_BRANCH: ${{ github.event.repository.default_branch }}
-        run: |
-          set -eu
-          git add -- README.md assets/metrics/repository-languages.svg
-          if test -f README.pt-BR.md; then git add -- README.pt-BR.md; fi
-          if git diff --cached --quiet; then echo "Metrics already current."; exit 0; fi
-          test -n "$GH_TOKEN" || { echo "Configure METRICS_PR_TOKEN before publishing metrics PRs."; exit 1; }
-          open_heads=$(gh pr list --base "$BASE_BRANCH" --state open --json headRefName --jq '.[].headRefName')
-          if printf '%s\n' "$open_heads" | grep -q '^chore/metrics-refresh-'; then
-            echo "Existing metrics PR awaiting review."; exit 0
-          fi
-          branch="chore/metrics-refresh-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
-          git switch -c "$branch"
-          git config user.name "metrics-bot"
-          git config user.email "metrics-bot@users.noreply.github.com"
-          git commit -m "chore: refresh repository engineering metrics"
-          gh auth setup-git
-          git push origin "HEAD:refs/heads/$branch"
-          gh pr create --base "$BASE_BRANCH" --head "$branch" --title "chore: refresh repository engineering metrics" --body "Generated metrics only. Review and merge manually after checks pass."
+        run: bash scripts/propose_metrics.sh

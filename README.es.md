@@ -1,5 +1,5 @@
 <!-- RMBarros-Dev | synchronized multilingual profile | 2026-11-29 -->
-<p align="right"><a href="README.md">English</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.es.md">Español</a></p>
+<p align="right"><a href="README.en.md">English</a> · <a href="README.md">Português (Brasil)</a> · <a href="README.es.md">Español</a></p>
 
 <div align="center">
   <img src="assets/brand/banner.svg" alt="Renan Monteiro Barros — Software Development" width="100%" />
@@ -13,6 +13,8 @@
 Soy estudiante de grado en Ciencias de la Computación en la Universidade Cruzeiro do Sul, Brasil. Desarrollo proyectos académicos, personales y experimentales para aplicar los fundamentos de la informática al desarrollo de software. Mis intereses incluyen ingeniería backend, aplicaciones Full Stack, API HTTP, bases de datos relacionales, calidad de software, seguridad e interfaces web accesibles.
 
 ## 02 · Portafolio de software
+
+> Para consultar los estudios de caso con enlaces a código y pruebas en commits concretos, visita la [versión en portugués](README.md) o la [versión en inglés](README.en.md).
 
 ### [Olokuti Digital](https://github.com/RMBarros-Dev/Olokuti-Digital)
 
