@@ -27,5 +27,8 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Test portfolio validators and automation helpers
+        run: python -m unittest discover -s tests -v
+
       - name: Validate SVG files and local profile references
         run: python scripts/validate_profile.py
