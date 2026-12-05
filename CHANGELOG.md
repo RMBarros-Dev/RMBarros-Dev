@@ -4,6 +4,13 @@ Registro de mudanças relevantes do repositório de perfil, separado dos ciclos 
 
 ## [Unreleased]
 
+### Engineering governance
+- Documented proposed branch rules and release policy; explicit dependency audit policy.
+- Changed weekly metrics automation to propose a manual-review PR instead of pushing to the default branch.
+- Added isolated live API and idempotence validation for metrics.
+- Validated four README variants and aggregated language metrics across the six project repositories.
+
+
 ### Added
 - Inclusão de Python Essentials 1 (Cisco Networking Academy, 30 h), Sensibilização para a Segurança Digital (SENAI-SC/LAB365, 6 h) e Cibersegurança: Anatomia Clássica de um Ciberataque (FGV Online, 9 h); catálogo passa a 41 registros e 1.987 h nominais.
 - Catálogo bilíngue atualizado para 41 registros de formação complementar, incluindo IA e Transformação Digital (Enap, 15 h, nota 92,14).

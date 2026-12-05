@@ -208,3 +208,9 @@ A trilha Cisco Junior Cybersecurity Analyst Career Path (120 h) foi concluída e
 ---
 
 <sub>RMBarros-Dev · Computer Science · Software Development</sub>
+
+<!-- REPOSITORY_METRICS_START -->
+### Distribuição de linguagens do portfólio
+
+Métricas pendentes da primeira atualização programada.
+<!-- REPOSITORY_METRICS_END -->

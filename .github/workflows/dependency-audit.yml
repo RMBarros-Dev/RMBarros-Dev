@@ -1,0 +1,22 @@
+name: Dependency audit
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify dependency audit applicability
+        run: |
+          python - <<'PY'
+          import subprocess
+          from pathlib import PurePosixPath
+          files = subprocess.check_output(['git', 'ls-files', '-z']).decode().split('\0')
+          names = {'package.json','pyproject.toml','Pipfile','poetry.lock','uv.lock','Cargo.toml','go.mod','Gemfile','composer.json','pom.xml','build.gradle','build.gradle.kts'}
+          manifests = [p for p in files if PurePosixPath(p).name in names or PurePosixPath(p).suffix in {'.csproj','.fsproj','.vbproj'} or PurePosixPath(p).name.startswith('requirements') and p.endswith('.txt')]
+          assert not manifests, f'Configure a real dependency scanner for: {manifests}'
+          print('No supported application dependency manifest; audit not applicable.')
+          PY
