@@ -6,7 +6,7 @@
 
 ![Copper and ivory RM monogram on deep green](assets/brand/banner.svg)
 
-[About me](#about-me) · [Formal education](#formal-education) · [Courses and certificates](#courses-and-certificates) · [Languages and tools](#languages-and-tools) · [Selected projects](#selected-projects)
+[About me](#about-me) · [Formal education](#formal-education) · [Courses and certificates](#courses-and-certificates) · [Languages and tools](#languages-and-tools) · [Selected projects](#selected-projects) · [Community, security, and license](#community-security-and-license)
 
 ## About me
 
@@ -98,6 +98,12 @@ These are academic or experimental projects. Evidence links point to specific co
 - **Limit:** A local application without networking, accounts, or persistence.
 
 [All repositories](https://github.com/RMBarros-Dev?tab=repositories)
+
+## Community, security, and license
+
+[Code of conduct](CODE_OF_CONDUCT.md) · [Contributing](CONTRIBUTING.md) · [MIT License](LICENSE) · [Security reports](SECURITY.md)
+
+This repository contains the profile and portfolio. Each linked project has its own documentation and license. Use the private reporting channels in the relevant policy for security or conduct concerns.
 
 ## Code metrics
 
