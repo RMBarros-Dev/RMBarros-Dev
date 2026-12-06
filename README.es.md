@@ -6,7 +6,7 @@
 
 ![Monograma RM en cobre y marfil sobre fondo verde oscuro](assets/brand/banner.svg)
 
-[Sobre mí](#sobre-mí) · [Formación académica](#formación-académica) · [Cursos y certificados](#cursos-y-certificados) · [Lenguajes y herramientas](#lenguajes-y-herramientas) · [Proyectos destacados](#proyectos-destacados)
+[Sobre mí](#sobre-mí) · [Formación académica](#formación-académica) · [Cursos y certificados](#cursos-y-certificados) · [Lenguajes y herramientas](#lenguajes-y-herramientas) · [Proyectos destacados](#proyectos-destacados) · [Colaboración, seguridad y licencia](#colaboración-seguridad-y-licencia)
 
 ## Sobre mí
 
@@ -98,6 +98,12 @@ Estos proyectos son académicos o experimentales. Los enlaces de evidencia apunt
 - **Límite:** Aplicación local, sin red, cuentas ni persistencia.
 
 [Todos los repositorios](https://github.com/RMBarros-Dev?tab=repositories)
+
+## Colaboración, seguridad y licencia
+
+[Código de conducta](CODE_OF_CONDUCT.md) · [Cómo contribuir](CONTRIBUTING.md) · [Licencia MIT](LICENSE) · [Avisos de seguridad](SECURITY.md)
+
+Este repositorio reúne el perfil y el portafolio. Cada proyecto vinculado tiene su propia documentación y licencia. Para cuestiones de seguridad o conducta, utiliza los canales privados indicados en las políticas.
 
 ## Métricas de código
 
