@@ -44,11 +44,11 @@
             "integration_id": 15368
           },
           {
-            "context": "audit",
+            "context": "Dependency security audit",
             "integration_id": 15368
           },
           {
-            "context": "validate",
+            "context": "Metrics runtime and publishing validation",
             "integration_id": 15368
           }
         ]

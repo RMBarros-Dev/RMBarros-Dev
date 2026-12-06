@@ -8,7 +8,7 @@ if git diff --cached --quiet; then
   exit 0
 fi
 
-: "${GH_TOKEN:?Configure METRICS_PR_TOKEN before publishing metrics PRs.}"
+: "${GH_TOKEN:?Configure METRICS_APP_ID and METRICS_APP_PRIVATE_KEY before publishing metrics PRs.}"
 : "${BASE_BRANCH:?Missing default branch.}"
 open_heads=$(gh pr list --base "$BASE_BRANCH" --state open --json headRefName --jq '.[].headRefName')
 if grep -q '^chore/metrics-refresh-' <<< "$open_heads"; then
