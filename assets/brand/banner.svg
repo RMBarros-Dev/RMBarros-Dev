@@ -1,27 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="500" viewBox="0 0 1500 500" role="img" aria-labelledby="title desc">
-<title id="title">RMBarros-Dev — identidade autoral</title>
-<desc id="desc">Monograma R e M sobrepostos em marfim e cobre sobre verde profundo, com assinatura Software Engineering.</desc>
-<defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102D21"/><stop offset=".58" stop-color="#0B1F16"/><stop offset="1" stop-color="#06140F"/></linearGradient>
-  <linearGradient id="copper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#D69A62"/><stop offset=".55" stop-color="#B8733A"/><stop offset="1" stop-color="#8F4E26"/></linearGradient>
-  <radialGradient id="glow"><stop stop-color="#315B43" stop-opacity=".42"/><stop offset="1" stop-color="#0B1F16" stop-opacity="0"/></radialGradient>
-  <pattern id="grain" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M0 41.5H42" stroke="#F5F2E8" stroke-opacity=".025"/></pattern>
-</defs>
-<rect width="1500" height="500" fill="url(#bg)"/>
-<ellipse cx="300" cy="250" rx="440" ry="340" fill="url(#glow)"/>
-<path d="M0 0H1500V500H0Z" fill="url(#grain)"/>
-<path d="M0 420C210 350 290 360 470 500M1500 0C1320 90 1280 210 1220 500" fill="none" stroke="#B8733A" stroke-opacity=".32" stroke-width="2"/>
-<path d="M0 0L160 0L0 160M1500 500H1350L1500 350" fill="none" stroke="#F5F2E8" stroke-opacity=".13" stroke-width="2"/>
-<g transform="translate(95 75)">
-  <text x="0" y="260" font-family="Georgia, 'Times New Roman', serif" font-size="300" fill="#F5F2E8" letter-spacing="-30">R</text>
-  <text x="128" y="340" font-family="Georgia, 'Times New Roman', serif" font-size="300" fill="url(#copper)" letter-spacing="-30">M</text>
-  <path d="M-8 255C65 145 195 95 325 135C360 146 383 163 398 185" fill="none" stroke="url(#copper)" stroke-width="10" stroke-linecap="round"/>
-  <path d="M395 185L378 175M395 185L382 202" fill="none" stroke="#B8733A" stroke-width="8" stroke-linecap="round"/>
-  <path d="M315 5L326 35L356 46L326 57L315 87L304 57L274 46L304 35Z" fill="#B8733A"/>
-</g>
-<path d="M565 95V405" stroke="#B8733A" stroke-width="3"/>
-<text x="625" y="230" font-family="Georgia, 'Times New Roman', serif" font-size="100" fill="#F5F2E8" letter-spacing="-3">RMBarros-<tspan fill="#B8733A">Dev</tspan></text>
-<text x="632" y="300" font-family="Arial, Helvetica, sans-serif" font-size="29" fill="#F5F2E8" letter-spacing="12">SOFTWARE ENGINEERING</text>
-<path d="M632 342H760" stroke="#B8733A" stroke-width="5"/>
-<text x="632" y="395" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#F5F2E8" letter-spacing="1">Desenvolvimento  ·  Arquitetura  ·  Produtos Digitais</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="268" viewBox="0 0 1200 268" role="img" aria-labelledby="title desc">
+  <title id="title">RMBarros-Dev</title>
+  <desc id="desc">Copper and ivory RM monogram with three connected nodes on a deep green field.</desc>
+  <defs>
+    <linearGradient id="bg" x2="100%" y2="100%">
+      <stop stop-color="#102D24"/>
+      <stop offset="1" stop-color="#071B15"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#C9DFD1" stroke-opacity=".10"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="268" rx="24" fill="url(#bg)"/>
+  <rect x="8" y="8" width="1184" height="252" rx="18" fill="none" stroke="#376354"/>
+  <rect x="710" y="9" width="472" height="250" rx="16" fill="url(#grid)"/>
+  <rect x="72" y="60" width="148" height="148" rx="27" fill="#1D4034" stroke="#638778"/>
+  <path d="M101 169V99h24a21 21 0 0 1 0 42h-24m24 0 22 28" fill="none" stroke="#F3EEE3" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M150 169v-55l18 26 18-26v55" fill="none" stroke="#E6AA7B" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="255" y="132" fill="#F3EEE3" font-family="system-ui, sans-serif" font-size="58" font-weight="700" letter-spacing="-1">RMBarros<tspan fill="#E6AA7B">.dev</tspan></text>
+  <path d="M257 156H648" stroke="#588072" stroke-width="2"/>
+  <text x="257" y="191" fill="#D9E9E1" font-family="ui-monospace, monospace" font-size="22" letter-spacing="4">CODE · TESTS · DATA</text>
+  <path d="M773 177h76l70-84h80l78 83h60" fill="none" stroke="#E6AA7B" stroke-opacity=".75" stroke-width="3"/>
+  <path d="M919 93v84l80-84v84h78" fill="none" stroke="#9AC1AF" stroke-opacity=".66" stroke-width="2"/>
+  <g fill="#15362B" stroke="#E6AA7B" stroke-width="3">
+    <circle cx="849" cy="177" r="10"/><circle cx="919" cy="93" r="12"/><circle cx="999" cy="93" r="10"/><circle cx="1077" cy="176" r="12"/>
+  </g>
 </svg>
