@@ -9,7 +9,9 @@ Integration: record base and head SHA, review diff and alerts, require all check
 Release: list tags, check manifest and public contract, select SemVer, update Unreleased, verify final SHA and checks, obtain publication approval. Never overwrite a tag; revert or issue a new patch.
 
 Required contexts:
-- Restore, build and run xUnit tests
-- Analyze csharp
+- Validate profile assets and documentation
 - Dependency security audit
 - Metrics runtime and publishing validation
+
+## Smoke test
+Run profile validator and publishing tests; verify bilingual README and SVG.
